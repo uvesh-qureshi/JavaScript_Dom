@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focess </title>
+</head>
+<body>
+    <form action="">
+        <h3>Focus & blur Events</h3>
+
+        <label for="username">username</label>
+        <br>
+        <input type="text" id="username">
+
+        <label for="">Email</label>
+
+        <input type="text" id="email">
+    </form>
+    <script>
+        let myInput=document.getElementById('username')
+       myInput.addEventListener('focus',function(){
+        myInput.style.background='green';
+       })
+
+
+
+     let email=document.getElementById('email')
+    </script>
+    
+</body>
+</html>

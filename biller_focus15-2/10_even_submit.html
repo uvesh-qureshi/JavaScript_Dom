@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="myForm">
+        <input type="text" name="username" id="username" placeholder="enter username" required>
+<br>
+        <button type="submit">submit</button>
+    </form>
+    <p id="result"></p>
+
+
+
+<script>
+   let username= document.getElementById('myForm')
+ let result= document.getElementById('result')
+ username.addEventListener('submit',function(e){
+    e.preventDefault()
+    const username1=e.target.username.value;
+    result.textContent='Submitted Username:'+ username1;
+ })
+</script>
+</body>
+</html>

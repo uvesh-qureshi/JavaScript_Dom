@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        img{
+            height: 200px;
+            width: 200px;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+
+<body>
+
+    <p id="heading1">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Veniam, odio.</p>
+    <h3 class="heading2">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt, eveniet.</h3>
+    <h5>Lorem ipsum dolor sit amet.</h5>
+    <h1>
+        this is a para graph
+    </h1>
+
+    <h2 class="b">Lorem ipsum dolor sit amet.</h2>
+
+    <img  class="c" src="https://plus.unsplash.com/premium_photo-1769380789163-cf2f0a79b20a?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyfHx8ZW58MHx8fHx8" alt="">
+
+<script>
+    let id=document.getElementById('heading1')
+    console.log(id);
+
+   let heading= document.getElementsByClassName('heading2')
+   console.log(heading);
+   
+
+   let heading5=document.getElementsByTagName('h5')
+   console.log(heading5);
+
+  let selector =document.querySelector('.b')
+  selector.innerText='i m uvesh qureshi' 
+  console.log(selector);
+
+
+
+//   let selector1 =document.querySelector('.c')
+//   selector1.src='https://images.unsplash.com/photo-1769650796145-30df10357926?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwzfHx8ZW58MHx8fHx8'
+  
+// console.log(selector1);
+
+
+
+
+
+
+ 
+
+  
+
+
+
+   
+
+
+   
+
+
+
+    
+</script>
+
+</body>
+</html>

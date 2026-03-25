@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <style>
+    
+
+#username{
+    border: 2px solid green;
+    border-radius: 10px;
+}
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <h3>Focus & blure Event</h3>
+
+        <label for="username">username</label>
+        <br>
+        <input type="text" id="username">
+
+        <h1>Prevent defaut ini stop</h1>
+<input type="text" id="myinput" required>
+<br>
+<button type="submit" id="btn">Submit</button>
+<p id="textMSg"></p>
+    </form>
+    <hr>
+
+    <hr>
+    <h3>Input Event</h3>
+    <input type="text" placeholder="type your name .." id="nameinput">
+    <p id="outerput"></p>
+
+    
+    <script>
+      let myDiv=document.getElementById('username');
+
+      myDiv.addEventListener('focus',function(){
+         myDiv.style.background='yellow'
+
+      })
+      myDiv.addEventListener('blur',function(){
+        myDiv.style.background='white'
+      })
+
+
+
+
+    let btn =document.getElementById('btn')
+    let message=document.getElementById('textMSg')
+    btn.addEventListener('click',function(e){
+        e.preventDefault()
+        message.textContent='summit messge'
+        
+    })
+
+  let nameinput= document.getElementById('nameinput')
+let outerput=  document.getElementById('outerput')
+
+nameinput.addEventListener('input',function(){
+    outerput.textContent='Hello '+ nameinput.value
+})
+
+
+
+
+     
+    </script>
+    
+</body>
+</html>

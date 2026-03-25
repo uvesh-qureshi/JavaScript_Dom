@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Focuss Blur Input</h3>
+
+    <label for="emailField">Email Id</label>
+     <br>
+     <input type="email"  id="emailField" placeholder="enter email">
+
+     <p id="message"></p>
+     <script>
+      let input=document.getElementById('emailField')
+      let message=document.getElementById('message')
+      
+      input.addEventListener('focus',function(){
+        message.textContent='please enter valid email'
+      })
+      input.addEventListener('input',function(){
+        message.textContent='typing...' + input.value
+      })
+input.addEventListener('blur',function(){
+    if(!input.value.includes('@')){
+        message.textContent='invalid Email'
+
+
+    }
+
+    else{
+        message.textContent='valid'
+    }
+})
+   
+     </script>
+</body>
+</html>

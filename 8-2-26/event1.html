@@ -1,0 +1,139 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button id="addBtn">Add Item</button>
+    <button id="delbtn">Remove</button>
+    <ul id="list">
+       <li>html</li>
+       <li>css</li>
+       <li>javascript</li>
+    </ul>
+
+    <script>
+let addBtn=document.getElementById('addBtn')
+let delbtn=document.getElementById('delbtn')
+
+let list=document.getElementById('list')
+
+
+
+addBtn.addEventListener('click',function(){
+    let value=prompt('enter the element ')
+
+    if (value !=='' && value!==null){
+        let li=document.createElement('li')
+        li.textContent=value
+        list.appendChild(li)
+    }
+
+})
+
+delbtn.addEventListener('click',function(){
+    let value=prompt('delete value')
+
+
+
+    if(value!=''&& value!=null){
+    let value=list.children;
+    for (let i=0;i<value.length;i++){
+        if(value[i].)
+    }
+
+
+    }
+})
+
+
+    </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>hello</h1>
+
+<button id="addbtn">AddItem</button>
+<button id="dbl">Delete Item</button>
+    <ul id="list">
+        <li>html</li>
+        <li>Css</li>
+        <li>JavaScript</li>
+        <li>bootstrap</li>
+    </ul>
+
+
+    <script>
+let addbtn=document.getElementById('addbtn')
+let dbl=document.getElementById('dbl')
+let list=document.getElementById('list')
+addbtn.addEventListener('click',function(){
+    let value=prompt('enter the user input')
+    if(value !='' && value !=null){
+      let li= document.createElement('li')
+      li.textContent=value
+      list.appendChild(li)
+
+    }
+   
+
+
+    
+})
+
+
+dbl.addEventListener('click',function(){
+    let itemtodo=prompt('enter the delete element')
+    let found=false
+       if(itemtodo!=0 && itemtodo!=null){
+        let item=list.children
+
+        for(let i=0;i<item.length;i++){
+            if(item[i].textContent===itemtodo){
+                item[i].remove()
+
+                found=true
+                break;
+            }
+        }
+        if(!found){
+            alert('item not found')
+        }
+
+       }
+})
+
+// dbl.addEventListener('click',function(){
+//     let itemtodo=prompt('enter the delete elemtn')
+//     if(itemtodo!='' && itemtodo!=null){
+//         let items=list.children;
+//         for(let i=0;i<items.length;i++){
+
+//             if(items[i].textContent==itemtodo){
+//                 items[i].remove()
+//             }
+//         }
+//     }
+
+// })
+   
+
+
+
+
+
+    </script>
+</body>
+</html>

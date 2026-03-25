@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+
+        button {
+  background-color: rgb(0, 123, 255);
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Browser Object model </h1>
+    <button id="openWin"> Open Window</button>
+    <button id="closeWin">Close Window</button>
+    <button id="reloadBtn">Reload Win</button>
+
+    <button id="replaceBtn">Replace Button</button>
+    <br>
+    <br>
+    <button id="browserinfo">Browser Information </button>
+    <button id="screenInfo">Screen Information</button>
+    <button id="confirmBtn">Process</button>
+    <button id="urlInfo">URl_INformation</button>
+    <a href="./histry_object.html">Go to next page</a>
+<script>
+    let openWin=document.getElementById('openWin')
+    openWin.addEventListener('click',function(){
+
+
+        window.open('https://www.facebook.com','facebook','width=600,height=600')
+         window.open('https://www.google.com','google',"width=600,height=500 ")
+
+    })
+   let closeWin=document.getElementById('closeWin')
+
+closeWin.addEventListener('click',function(){
+    window.close()
+
+})
+
+
+
+   let reloadBtn=document.getElementById('reloadBtn')
+   reloadBtn.addEventListener('click',function(){
+    location.reload()
+   })
+ 
+   let replaceBtn=document.getElementById('replaceBtn')
+   replaceBtn.addEventListener('click',function(){
+
+    location.replace('https://www.google.com')
+   })
+let browserInfo = document.getElementById('browserinfo');
+
+
+browserInfo.addEventListener('click',function(){
+    let browser=`browser Information
+    App name:  ${navigator.appName}
+    App version:${navigator.appVersion}
+    user Agent:${navigator.userAgent}
+    user language:${navigator.language}
+    user browser: ${navigator.browserInfo}`;
+    alert(browser)
+})
+
+// browserInfo.addEventListener('click', function () {
+
+//   let browser = `Browser information:
+// App Name: ${navigator.appName}
+// App Version: ${navigator.appVersion}
+// User Agent: ${navigator.userAgent}
+// Platform: ${navigator.platform}
+// Language: ${navigator.language}`;
+
+//   alert(browser);
+// });
+
+
+
+let screenInfo1 = document.getElementById('screenInfo');
+
+screenInfo1.addEventListener('click', function () {
+
+    let info = `Screen Information:
+Screen Height: ${window.screen.height}px
+Screen Width: ${window.screen.width}px`;
+
+    alert(info);
+});
+
+let confirmBtn= document.getElementById('confirmBtn')
+
+
+
+
+confirmBtn.addEventListener('click',function(){
+    let result=confirm('are you sure')
+    if(result){
+        alert ('you click okkk')
+    }else{
+        alert('you clicked Cancle')
+    }
+})
+
+let urlInfo=document.getElementById('urlInfo')
+
+urlInfo.addEventListener('click',function(){
+    let url=`URL: ${location.href}
+    PORT:${location.port}
+    PATH:${location.pathname}
+    protocal:${location.protocol}
+
+    HOst:${location.host}
+    HGostName:${location.hostname}
+     
+    `
+    alert(url)
+})
+//---------------------------------------------------------//
+
+// setTimeout(function(){
+//     alert('i will exceute after 2 second')
+// },2000)
+
+let count=0
+let timer=setInterval(function(){
+    console.log('Runner');
+    count++
+    if(count==5){
+        clearInterval(timer)
+    }
+    
+},1000)
+
+
+
+</script>
+
+    
+</body>
+</html>

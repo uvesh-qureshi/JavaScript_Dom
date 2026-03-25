@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="mydiv">
+    <h2>Welcome to my website</h2>
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+        Consequatur laudantium itaque assumenda tenetur hic repellendus 
+        odio laboriosam ratione est, accusantium, blanditiis repellat?
+         Alias,
+         possimus. Quod suscipit quibusdam necessitatibus et nostrum.
+    </p>
+
+
+
+    <!-- <h3>THANK for Visiteing our wesite </h3> -->
+    </div>
+
+
+
+    <ul id="mylist">
+        <li>Home</li>
+        <li>About</li>
+        <li>Content</li>
+        <li>gfhj</li>
+    </ul>
+    <script>
+// let div=document.getElementById('mydiv')
+// let heading=document.createElement('h3')
+// heading.textContent='welcome to apna colllege'
+// mydiv.appendChild(heading)
+// console.log(heading);
+
+// let list=document.getElementById("mylist")
+// let create=document.createElement('li')
+// create.textContent='price'
+// let pos=list.firstElementChild
+// console.log(pos);
+
+// console.log(create);
+// list.insertBefore(create, pos);
+
+// let list=document.getElementById('mylist')
+// let list=document.createElement('li')
+// list.textContent='Price'
+// div.appendChild(list)
+
+// console.log(list);
+
+
+//  let lists=document.createElement('li')
+//  list.textContent='homee'
+//  let position=list.lastElementChild;
+//  console.log(position);
+ 
+
+ let list=document.getElementById("mylist")
+ let li=document.createElement('li')
+
+li.textContent='services'
+let pos=list.firstElementChild.nextElementSibling.nextElementSibling
+console.log(pos);
+list.insertBefore(li,pos)
+//list .insertbefore(li,children[0])
+
+ 
+
+
+
+
+
+let mydiv=document.getElementById('mydiv')
+let cretae=document.createElement('h1')
+cretae.textContent='uvesh qureshi'
+let heading=document.createElement('h3')
+heading.textContent='hello uvesh qureshi '
+mydiv.appendChild(heading)
+mydiv.appendChild(cretae)
+console.log(heading);
+
+
+            </script>
+</body>
+</html>

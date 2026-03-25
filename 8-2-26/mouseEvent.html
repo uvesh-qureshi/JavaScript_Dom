@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+                #btn {
+  background-color: red;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+#like{
+    font-size: 22px;
+    cursor: pointer;
+}
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>MOusse Event in Dom</h2>
+
+    <div id="box" style="width: 150px; height: 150px; background-color: skyblue;" onmouseover="hover()" onmouseout="out()">helo</div>
+    
+    <hr>
+    <hr>
+
+
+
+    <button id="btn" onmousedown="press()" onmouseup="release()">lick me</button>
+  <p onmousemove="move()">mouse move here</p>
+
+  <hr>
+  <div id="card" style="width: 200px; height: 120px;
+  background-color: #ddd; text-align: center;
+  line-height: 120px;" onmouseover="big()" onmouseout="small()">
+  hove Card
+
+  </div>
+    <br>
+    <hr>
+    <hr>
+    <div id="like" onmousedown="like()" onmouseup="unlike()">like</div>
+    <script>
+        function hover(){
+            document.getElementById('box').style.background='orange'
+        }
+        function out(){
+            document.getElementById('box').style
+            .background='skyblue'
+        }
+
+        
+
+        function press(){
+            let btn=document.getElementById('btn')
+            btn.style.background='#4CAF50';
+            btn.style.transform='scale(.95)'
+            btn.innerText='presss'
+           
+        }
+
+        function release(){
+            let btn=document.getElementById('btn')
+
+            btn.style.background='yellow'
+            btn.style.transform='scale(1)'
+            btn.innerText='press thre button'
+        }
+
+
+        function big(){
+            document.getElementById('card').style
+            
+            .transform='scale(1.1)'
+             document.getElementById('card').style.fontSize='20px'
+
+
+        }
+        function small(){
+            document.getElementById('card').style.transform='scale(1)'
+                         document.getElementById('card').style.fontSize='16px'
+        }
+
+
+
+
+function like(){
+  let l= document.getElementById('like')
+  l.style.color='red'
+  l.style.innerText='like a'
+
+}
+  function unlike(){
+     let l= document.getElementById('like')
+       l.color='orange'
+       l.innerText='liked000- a'
+
+
+  }
+
+
+
+
+    </script>
+</body>
+</html>

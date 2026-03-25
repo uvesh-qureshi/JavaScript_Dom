@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="myForm">
+        <label>Name</label>
+        <br>
+        <input type="text" id="name">
+
+        <br>
+        <br>
+        <label>Email</label>
+        <input type="email" id="email">
+        <br>
+        <br>
+        <label>Course</label>
+        <select  id="course">
+        <option selected disabled="Selet Course"></option>
+        <option value="html">html</option>
+        <option value="Css">Css</option>
+        <option value="javaScript">JavaScript</option>
+        </select>
+        <br>
+        <br>
+        <button type="submit">submit</button>
+
+    </form>
+    <p id="outer">outer</p>
+    <script>
+        const nameInput=document.getElementById('name')
+       const email=document.getElementById('email')
+      const course= document.getElementById('course')
+     const form=document.getElementById('myForm')
+    const name=document.getElementById('name')
+  let outer=  document.getElementById('outer')
+
+nameInput.addEventListener('focus',function(){
+    nameInput.style.background='red'
+})
+nameInput.addEventListener('blur',function(){
+
+    nameInput.style.background=''
+    if(nameInput.value==''){
+        alert('name is sdkfj')
+    }
+ 
+})
+
+
+email.addEventListener('input',function(){
+    outer.textContent='typing email:'+ this.value
+})
+
+
+
+course.addEventListener('change',function(){
+    outer.textContent='Select course:'+this.value
+})
+    </script>
+</body>
+</html>

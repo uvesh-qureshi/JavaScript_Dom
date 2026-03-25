@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+
+
+
+        input{
+            width: 100%;
+            padding: 8px;
+            margin-top: 8px;
+        }
+
+        .error{
+            color: red;
+            font-size: 13px;
+
+        }
+
+form{
+    background-color: white;
+    padding: 20px;
+    width: 400px;
+    border-radius: 6px;
+    box-shadow: 0 0 8px rgb(0, 0,0,.5);
+}
+button {
+margin-top: 12px;
+padding: 8px;
+width: 100%;
+background-color: #28a745;
+color: white;
+border: none;
+cursor: pointer;
+}
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="myForm">
+        <h3>Login</h3>
+        <input type="text" id="name" placeholder="Enter the name">
+        <div class="error" id="nameError">Name is required </div>
+        <input type="text " id="email" placeholder="Enter email">
+        <div class="error" id="emailError">Invalid email</div>
+        <button type="Submit">Submit</button>
+    </form>
+
+<script>
+  const form=document.getElementById('myForm')
+  const nameInput= document.getElementById('name')
+ const nameError=document.getElementById('nameError')
+  const emailInput=document.getElementById('email')
+  const emailError=document.getElementById('emailError')
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    let valid=true;
+    if(nameInput.value===''){
+     nameError.style.display='block'
+     valid=false;
+    }else
+    {
+        nameError.style.display='none'
+    }
+
+    if(emailInput.value ===""){
+        emailError.innerText='email .is required'
+
+        emailError.style.display='block';
+        valid=false;
+    } else
+
+    if(!emailInput.value.includes('0')){
+        emailError.innerText='invalid Email'
+        emailError.style.display='block'
+        valid=false;
+    }else{
+        emailError.style.display='none'
+    }
+    if(valid){
+        alert('form submitted succesfull...')
+        form.reset();
+    }
+
+
+  })
+
+</script>
+</body>
+</html>

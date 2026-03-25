@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        #btn {
+  background-color: red;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+        #list{
+  background-color: red;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  position: relative;
+  text-align: center;
+  left: 250px;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+      #btn1{
+  background-color: red;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  position: relative;
+  text-align: center;
+  left: 250px;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+img{
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    position: relative;
+    left: 200px;
+}
+  
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <!-- <button id="btn">Click me</button>
+  <br>
+  <br> -->
+<br>
+<br>
+  <img src="https://images.unsplash.com/photo-1761839257664-ecba169506c1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxfHx8ZW58MHx8fHx8" alt="">
+
+<br>
+
+  <button onclick="changeImage()" id="btn">Change IMage</button>
+ 
+  <hr>
+  <hr>
+  <hr>
+
+  <ul id="list1">
+    <li>Js</li>
+    <li>Css</li>
+    <li>Js</li>
+    <li>bs</li>
+  </ul>
+    <button id="btn1" onclick="handleAdd()">Add item</button>
+
+
+
+  <!-- <button id="dbl">double click me</button>
+ 
+        document.getElementById('btn').addEventListener('click',function(){
+            alert('add event lister')
+        }
+
+        )
+let double=document.getElementById('dbl').addEventListener('copy' ,function(){
+    alert('double click me')
+}) -->
+   <script>
+
+let img=document.getElementById('img')
+function changeImage(){
+    img.src='https://images.unsplash.com/photo-1770064319797-2c156a2aaf1e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwzfHx8ZW58MHx8fHx8'
+
+}
+
+
+let list1=document.getElementById('list1')
+function handleAdd(){
+    let item=document.createElement('li')
+item.textContent='React'
+list1.append(item)
+
+
+
+}
+
+
+
+   </script>
+
+
+</body>
+</html>
+
+
+
+
+
+

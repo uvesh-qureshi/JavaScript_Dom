@@ -1,0 +1,20 @@
+
+// var a=null
+// console.log(typeof("a"));
+// console.log(a);
+
+
+// Arithmetic operator
+// Comparison (Relational) operator
+//logical operator
+// Assignment Operator
+// Bitwise Operator
+// Increment and Decrement Operatore
+// Ternary Operator
+// safe Assignment Operator(?=)
+//groupinng Operator(5+2*3)
+// spread operator(...)
+//comma operator(,)
+//nullish coalescing operator(??)
+
+//+,-,*
