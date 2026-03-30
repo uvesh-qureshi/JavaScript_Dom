@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button id="addBtn">Add item</button>
+    <button id="delBtn">Remove Item</button>
+    <ul id="list">
+        <li>Html</li>
+        <li>Css</li>
+        <li>Js</li>
+        <li>Python</li>
+    </ul>
+    <script>
+
+let addBtn=document.getElementById('addBtn')
+let delBtn=document.getElementById("delBtn")
+addBtn.addEventListener('click',function(){
+    let value=prompt('enter the items')
+    if(value !=="" && value!==null){
+      let li= document.createElement('li')
+      li.textContent=value;
+      list.appendChild(li)
+
+    }
+
+})
+delBtn.addEventListener('click',function(){
+    let item=prompt('enter items name to delete')
+    if(item!=="" && item!==null){
+        let items=list.children;
+        for(let i=0;i<items.length;i++){
+
+            if(items[i].textContent===item){
+                items[i].remove()
+            }
+
+
+        }
+    }
+})
+
+
+    </script>
+</body>
+</html>
